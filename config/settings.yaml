@@ -1,0 +1,15 @@
+# Personal Job Finder AI - Application Settings
+app:
+  name: "Personal Job Finder AI"
+  version: "0.1.0"
+  timezone: "Asia/Jakarta"
+
+database:
+  path: "data/database/jobs.db"
+
+export:
+  path: "data/exports/Personal_Job_Finder.xlsx"
+
+logging:
+  level: "INFO"
+  path: "logs/app.log"

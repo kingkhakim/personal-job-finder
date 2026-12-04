@@ -1,0 +1,17 @@
+# Personal Job Finder AI - Target Job Sources
+# The six job portals this application targets.
+# Scraping/integration is NOT implemented yet; this file only declares the sources.
+
+sources:
+  - name: JobStreet
+    enabled: true
+  - name: Glints
+    enabled: true
+  - name: LinkedIn
+    enabled: true
+  - name: Karir.com
+    enabled: true
+  - name: Dealls
+    enabled: true
+  - name: Kalibrr
+    enabled: true

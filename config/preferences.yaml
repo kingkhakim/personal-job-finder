@@ -1,0 +1,29 @@
+# Personal Job Finder AI - User Job Preferences
+# These are default preferences for a single local user.
+# Edit these values to match your career goals.
+
+preferred_job_titles:
+  - Software Engineer
+  - Backend Developer
+  - Full Stack Developer
+  - Data Engineer
+  - DevOps Engineer
+
+preferred_locations:
+  - Jakarta
+  - Remote
+  - Indonesia
+
+preferred_work_types:
+  - Full-time
+  - Contract
+
+min_salary_idr: 10000000
+max_salary_idr: 20000000
+currency: IDR
+
+experience_level:
+  - Mid
+  - Senior
+
+remote_ok: true

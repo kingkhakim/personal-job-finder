@@ -1,0 +1,1 @@
+# Profile package for Personal Job Finder AI
